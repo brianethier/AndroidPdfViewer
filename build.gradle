@@ -25,3 +25,7 @@ subprojects {
         }
     }
 }
+
+tasks.register("publishToMavenLocal") {
+    dependsOn(":android-pdf-viewer:publishReleasePublicationToMavenLocal")
+}
